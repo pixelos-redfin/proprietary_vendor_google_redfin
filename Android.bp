@@ -25405,7 +25405,7 @@ prebuilt_etc_xml {
     name: "android.hardware.camera.provider@2.7-service-google.xml",
     owner: "google",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.camera.provider@2.7-service-google.xml",
-    filename_from_src: true,
+    filename: "android.hardware.camera.provider@2.7-service-google-redfin.xml",
     sub_dir: "vintf/manifest",
     soc_specific: true,
 }
